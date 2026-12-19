@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="title">
+  <title id="title">PROVE-CPS · Who Is Responsible for Missing Device Evidence?</title>
+  <rect width="128" height="128" rx="28" fill="#005978"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M64 41Q50 27 24 32v60q23-4 40 9 17-13 40-9V32Q78 27 64 41v60" stroke="white" stroke-width="7" />
+    <path d="M36 53h15M36 68h15M74 63l8 8 12-17" stroke="#92F1CC" stroke-width="5" />
+  </g>
+</svg>
